@@ -1,0 +1,8 @@
+{
+  "watch": ["source"],
+  "ext": ".js,.ts",
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "exec": "npx ts-node ./source/web.ts"
+}
